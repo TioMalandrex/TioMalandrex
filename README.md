@@ -23,6 +23,9 @@ Self-hosted environments, game servers, Discord bots and web development.
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![Discord](https://img.shields.io/badge/Discord.js-5865F2?style=flat&logo=discord&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
 
 ---
 
@@ -37,12 +40,26 @@ Self-hosted environments, game servers, Discord bots and web development.
 
 ---
 
-### 🤖 Discord Bots
+### 🚀 Projects
 
 | Project | Description | Stack |
 |---|---|---|
-| [Bot-The-Isle-Evrima](https://github.com/TioMalandrex/Bot-The-Isle-Evrima) | Full-featured bot for The Isle Evrima — dino storage, economy, skin changer, RCON integration and web UI | Node.js · Discord.js · SQLite · Express |
-| [deadside-discord-bot](https://github.com/TioMalandrex/deadside-discord-bot) | Discord bot for Deadside game server management and player interaction | Python · discord.py |
+| [EventFlow-ERP](https://github.com/TioMalandrex/EventFlow-ERP) | Financial and operations management for event producers — ticket tiers, costs, cash flow, CSV sales import, staff check-in and supplier portal | Next.js · React · TypeScript · Prisma · PostgreSQL |
+| [Portal-The-Isle-Evrima](https://github.com/TioMalandrex/Portal-The-Isle-Evrima) | Community hub for The Isle: Evrima LATAM — live server list, news, forum and staff CMS | Next.js · Payload CMS · TypeScript · PostgreSQL |
+| [crm-anhanga](https://github.com/TioMalandrex/crm-anhanga) | CRM with service tickets, Kanban pipeline, import/export, audit log and MFA login | React · Base44 |
+| [coe-site](https://github.com/TioMalandrex/coe-site) | Portal with restricted area, academy and exams, document library, roster and recruitment | React · Base44 |
+| [WeazelNews](https://github.com/TioMalandrex/WeazelNews) | Interactive news site for a FiveM roleplay server | Node.js · EJS · CSS |
+| [plataforma-de-eventos](https://github.com/TioMalandrex/plataforma-de-eventos) | Event platform (early stage — README only) | — |
+
+---
+
+### 🍴 Forks
+
+<samp>
+• <a href="https://github.com/TioMalandrex/MTA-DayZ-Asia">MTA-DayZ-Asia</a> and <a href="https://github.com/TioMalandrex/mta-dayz">mta-dayz</a> — MTA:SA DayZ gamemodes (Lua)<br/>
+• <a href="https://github.com/TioMalandrex/deadside-killfeed-bot">deadside-killfeed-bot</a> — Deadside killfeed and leaderboard bot for Discord (Node.js)<br/>
+• <a href="https://github.com/TioMalandrex/completionistVI">completionistVI</a> — 100% completion menu for GTA VI
+</samp>
 
 ---
 
