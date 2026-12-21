@@ -49,7 +49,6 @@ Self-hosted environments, game servers, Discord bots and web development.
 | [crm-anhanga](https://github.com/TioMalandrex/crm-anhanga) | CRM with service tickets, Kanban pipeline, import/export, audit log and MFA login | React · Base44 |
 | [coe-site](https://github.com/TioMalandrex/coe-site) | Portal with restricted area, academy and exams, document library, roster and recruitment | React · Base44 |
 | [WeazelNews](https://github.com/TioMalandrex/WeazelNews) | Interactive news site for a FiveM roleplay server | Node.js · EJS · CSS |
-| [plataforma-de-eventos](https://github.com/TioMalandrex/plataforma-de-eventos) | Event platform (early stage — README only) | — |
 
 ---
 
